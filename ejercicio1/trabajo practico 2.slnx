@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="ejercicio1/ejercicio1.csproj" />
+  <Project Path="ejercicio6/ejercisio6.csproj" Id="01708204-29e2-4e45-a028-8551348eecbc" />
+  <Project Path="ejercisio 5/ejercisio 5.csproj" Id="ad35221c-fcbe-4641-bd41-4e2ffc37d68d" />
+  <Project Path="ejercisio 7/ejercisio 7.csproj" Id="2691ed93-3226-4eff-afda-9481a9e63a91" />
+  <Project Path="ejercisio2/ejercisio2.csproj" Id="0262fce6-26ea-4687-bbc6-79952c311f6e" />
+  <Project Path="ejercisio3/ejercisio3.csproj" Id="c4df568d-a6d8-4e87-9b31-a61dc4029c70" />
+  <Project Path="ejercisio4/ejercisio4.csproj" Id="283366bc-0b4e-4ba3-8b56-b45445781b40" />
+</Solution>

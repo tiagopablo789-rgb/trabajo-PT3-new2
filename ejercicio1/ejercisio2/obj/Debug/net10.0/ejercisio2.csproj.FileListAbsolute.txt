@@ -1,0 +1,14 @@
+D:\trabajos practicos taller de sofware\Trabajos Taller II\trabajo practico 2\ejercicio1\ejercisio2\bin\Debug\net10.0\ejercisio2.exe
+D:\trabajos practicos taller de sofware\Trabajos Taller II\trabajo practico 2\ejercicio1\ejercisio2\bin\Debug\net10.0\ejercisio2.deps.json
+D:\trabajos practicos taller de sofware\Trabajos Taller II\trabajo practico 2\ejercicio1\ejercisio2\bin\Debug\net10.0\ejercisio2.runtimeconfig.json
+D:\trabajos practicos taller de sofware\Trabajos Taller II\trabajo practico 2\ejercicio1\ejercisio2\bin\Debug\net10.0\ejercisio2.dll
+D:\trabajos practicos taller de sofware\Trabajos Taller II\trabajo practico 2\ejercicio1\ejercisio2\bin\Debug\net10.0\ejercisio2.pdb
+D:\trabajos practicos taller de sofware\Trabajos Taller II\trabajo practico 2\ejercicio1\ejercisio2\obj\Debug\net10.0\ejercisio2.GeneratedMSBuildEditorConfig.editorconfig
+D:\trabajos practicos taller de sofware\Trabajos Taller II\trabajo practico 2\ejercicio1\ejercisio2\obj\Debug\net10.0\ejercisio2.AssemblyInfoInputs.cache
+D:\trabajos practicos taller de sofware\Trabajos Taller II\trabajo practico 2\ejercicio1\ejercisio2\obj\Debug\net10.0\ejercisio2.AssemblyInfo.cs
+D:\trabajos practicos taller de sofware\Trabajos Taller II\trabajo practico 2\ejercicio1\ejercisio2\obj\Debug\net10.0\ejercisio2.csproj.CoreCompileInputs.cache
+D:\trabajos practicos taller de sofware\Trabajos Taller II\trabajo practico 2\ejercicio1\ejercisio2\obj\Debug\net10.0\ejercisio2.dll
+D:\trabajos practicos taller de sofware\Trabajos Taller II\trabajo practico 2\ejercicio1\ejercisio2\obj\Debug\net10.0\refint\ejercisio2.dll
+D:\trabajos practicos taller de sofware\Trabajos Taller II\trabajo practico 2\ejercicio1\ejercisio2\obj\Debug\net10.0\ejercisio2.pdb
+D:\trabajos practicos taller de sofware\Trabajos Taller II\trabajo practico 2\ejercicio1\ejercisio2\obj\Debug\net10.0\ejercisio2.genruntimeconfig.cache
+D:\trabajos practicos taller de sofware\Trabajos Taller II\trabajo practico 2\ejercicio1\ejercisio2\obj\Debug\net10.0\ref\ejercisio2.dll
